@@ -1,0 +1,4 @@
+document.getElementById('burger').onclick=function(){var d=document.getElementById('drawer');d.classList.toggle('open');this.textContent=d.classList.contains('open')?'\u2715':'\u2630'};
+var s=document.getElementById('csearch');if(s)s.oninput=function(){var q=this.value.toLowerCase();document.querySelectorAll('[data-card]').forEach(function(c){c.style.display=c.textContent.toLowerCase().includes(q)?'':'none'})};
+function waForm(id,title){var f=document.getElementById(id);if(!f)return;f.onsubmit=function(e){e.preventDefault();var lines=[title];new FormData(f).forEach(function(v,k){if(v)lines.push(k+': '+v)});window.open('https://wa.me/923451166610?text='+encodeURIComponent(lines.join('\n')),'_blank')}}
+waForm('trialForm','Free Trial Request — Al-Mumtaz Academy');waForm('admForm','Admission Application — Al-Mumtaz Academy');waForm('contactForm','Contact — Al-Mumtaz Academy');
